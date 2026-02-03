@@ -1,0 +1,110 @@
+/* 全体背景 */
+body {
+  font-family: sans-serif;
+  background: #eef1ff;
+}
+
+.app {
+  max-width: 360px;
+  margin: 60px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 16px;
+  color: #555;
+}
+
+/* 入力エリア */
+.input-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* 時間入力 */
+input[type="time"] {
+  align-self: center;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  background: #f3f4ff;
+}
+
+/* テキスト入力 */
+.cloud-input {
+  display: flex;
+  justify-content: center;
+}
+
+.cloud-input input {
+  width: 100%;
+  max-width: 300px;
+
+  padding: 14px 18px;
+  font-size: 14px;
+
+  border: none;
+  outline: 3px solid rgba(255, 111, 145, 0.35);
+  outline-offset: 2px;
+
+  border-radius: 999px;
+  background: #fff;
+
+  transition: outline 0.3s ease;
+}
+
+
+/* リスト */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f9f9ff;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+}
+
+li span.done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+li .time {
+  font-size: 12px;
+  color: #777;
+}
+
+li button {
+  border: none;
+  background: #ff6f91;
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+/* 時間到達（未完了） */
+li.overdue span {
+  color: #ff6f91; /* 削除ボタンと同じピンク */
+  font-weight: bold;
+}
